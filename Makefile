@@ -11,7 +11,7 @@ AST_GREP_VERSION := 0.51.3
 # renovate: datasource=npm depName=jscpd
 JSCPD_VERSION := 5.4.3
 # renovate: datasource=npm depName=lefthook
-LEFTHOOK_VERSION := 2.2.3
+LEFTHOOK_VERSION := 2.2.4
 # renovate: datasource=npm depName=markdownlint-cli2
 MARKDOWNLINT_VERSION := 0.24.2
 # renovate: datasource=github-releases depName=google/osv-scanner extractVersion=^v(?<version>.+)$
